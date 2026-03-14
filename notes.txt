@@ -1,0 +1,7 @@
+npm create vite@latest trinova-app -- --template react-ts
+
+npm install -D tailwindcss@3.4.17 postcss autoprefixer sass
+
+npx tailwindcss init -p
+
+npm install react-router-dom
